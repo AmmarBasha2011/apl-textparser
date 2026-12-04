@@ -1,0 +1,20 @@
+{
+  "name": "textparser",
+  "package": "textparser",
+  "version": "1.0.0",
+  "title": "مكتبة textparser — مكتبة textparser للغة APL للغة APL",
+  "description": "مكتبة textparser للغة APL. كلمات عربية للغة APL تلف حزمة textparser.",
+  "entry": "textparser_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "textparser"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "textparser"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-textparser"
+}
