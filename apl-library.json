@@ -3,7 +3,7 @@
  "package": "textparser",
  "version": "1.0.0",
  "title": "مكتبة textparser للغة APL",
- "description": "مكتبة textparser للغة APL. كلمات عربية للغة APL تلف حزمة textparser.",
+ "description": "تحليل النصوص بقواعد مركّبة بأسماء عربية: الأنماط والتكرار.",
  "entry": "textparser_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
